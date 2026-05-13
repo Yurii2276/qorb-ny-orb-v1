@@ -1,0 +1,16 @@
+{
+  "name": "qorb-ny-orb-v1",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/backtest.js",
+  "scripts": {
+    "backtest": "node src/backtest.js",
+    "paper": "node src/paper.js",
+    "optimize": "node src/optimizer.js"
+  },
+  "dependencies": {
+    "ccxt": "^4.5.52",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.7"
+  }
+}
